@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "trainwithzukiwebsite",
+  "compatibility_date": "2026-04-18",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "trainwithzukiwebsite"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
